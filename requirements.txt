@@ -1,0 +1,22 @@
+# Numerical computation and symbolic mathematics
+numpy
+scipy
+sympy
+
+# Finite difference methods and code generation
+devito
+
+# Data analysis
+pandas
+
+# Scientific visualization
+matplotlib
+plotly
+
+# Image processing and animations
+imageio
+pillow
+
+# Jupyter environment
+jupyter
+ipython
