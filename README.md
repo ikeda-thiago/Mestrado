@@ -87,7 +87,17 @@ IKEDA, T. B. Explorando Devito: uma Abordagem para Otimizar a Resolução de Esc
 
 ## Agradecimentos
 
-O presente trabalho contou com o apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES).
+O presente trabalho contou com o apoio da Coordenação
+de Aperfeiçoamento de Pessoal de Nível Superior (CAPES).
+
+Agradecimentos à Profa. Dra. Gilcilene Sanchez de Paulo,
+pela orientação durante o desenvolvimento da pesquisa.
+
+Agradecimentos especiais a
+[Zoe Leibowitz](https://github.com/ZoeLeibowitz),
+do Imperial College London, pelo suporte e pelas
+contribuições relacionadas à integração experimental
+entre Devito e PETSc.
 
 ## Contato
 
