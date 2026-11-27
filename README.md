@@ -61,23 +61,101 @@ descrição dos problemas matemáticos investigados.
 
 ## Resultados numéricos
 
-### Equações diferenciais parciais hiperbólicas
+Nesta seção são apresentados alguns dos principais
+resultados numéricos obtidos durante o desenvolvimento
+da dissertação, contemplando problemas clássicos de
+equações diferenciais parciais e aplicações em
+Fluidodinâmica Computacional.
 
-Resultados das simulações numéricas dos problemas
-de convecção utilizando o Devito.
+### 1. Equações de Navier-Stokes — Cavidade com tampa móvel
 
-| Simulação original | Simulação modificada |
+O problema da cavidade com tampa móvel (*lid-driven
+cavity*) foi resolvido utilizando a formulação
+corrente-vorticidade das equações de Navier-Stokes
+e o Método de Diferenças Finitas implementado em Devito.
+
+As figuras apresentam a função corrente e o campo
+de velocidades para diferentes números de Reynolds.
+
+| Re = 100 | Re = 400 | Re = 10.000 |
+|:---:|:---:|:---:|
+| <img src="Resultados/Cavidade/re100.png" width="280"> | <img src="Resultados/Cavidade/re400.png" width="280"> | <img src="Resultados/Cavidade/re10000.png" width="280"> |
+| Malha 129 × 129 | Malha 129 × 129 | Malha 257 × 257 |
+
+#### Vórtices secundários
+
+Detalhamento das linhas de corrente na região
+inferior da cavidade para Re = 10.000.
+
+<p align="center">
+  <img src="Resultados/Cavidade/re10000_corner.png"
+       width="500">
+</p>
+
+### 2. Equação de difusão — EDP parabólica
+
+Resolução numérica da equação de difusão considerando
+diferentes termos fonte e comparação com soluções
+analíticas.
+
+| Solução numérica | Comparação numérica e analítica |
 |:---:|:---:|
-| ![Simulação original](./Códigos/Problemas%20Clássicos/EDP%20Hiperbólica/GIFs/wave_propagation_3d.gif) | ![Simulação modificada](./Códigos/Problemas%20Clássicos/EDP%20Hiperbólica/GIFs/modified_wave_propagation_3d.gif) |
+| <img src="Resultados/Difusao/solucao_3d.png" width="420"> | <img src="Resultados/Difusao/comparacao_analitica.png" width="420"> |
 
-### Integração Devito e PETSc
+### 3. Equação de convecção — EDP hiperbólica
 
-Resultados numéricos da equação de Poisson obtidos
-com as abordagens investigadas na dissertação.
+Investigação de métodos numéricos aplicados a problemas
+de transporte em uma e duas dimensões.
+
+#### Convecção unidimensional
+
+Comparação entre aproximações numéricas e a solução
+analítica do problema de convecção.
+
+<p align="center">
+  <img src="Resultados/Conveccao/conveccao_1d.png"
+       width="650">
+</p>
+
+#### Convecção bidimensional
+
+Evolução temporal da solução numérica obtida com Devito.
+
+<p align="center">
+  <img src="Resultados/Conveccao/conveccao_2d.gif"
+       width="600">
+</p>
+
+### 4. Equação de Poisson — EDP elíptica
+
+Resolução numérica da equação de Poisson em duas
+e três dimensões espaciais, com comparação entre
+as soluções numéricas e analíticas.
+
+| Poisson 2D | Poisson 3D |
+|:---:|:---:|
+| <img src="Resultados/Poisson/poisson_2d.png" width="420"> | <img src="Resultados/Poisson/poisson_3d.png" width="420"> |
+
+### 5. Integração Devito e PETSc
+
+Investigação da integração da biblioteca PETSc ao
+Devito para a resolução de sistemas lineares
+provenientes da discretização da equação de Poisson.
+
+São consideradas duas abordagens:
+
+- Formulação pseudo-transiente utilizando Devito;
+- Resolução do sistema linear utilizando Devito e PETSc.
 
 | Devito — Pseudo-transiente | Devito + PETSc |
 |:---:|:---:|
-| ![Devito](./Códigos/PETSc/11_devito.png) | ![PETSc](./Códigos/PETSc/21_petsc.png) |
+| <img src="Resultados/PETSc/devito.png" width="420"> | <img src="Resultados/PETSc/devito_petsc.png" width="420"> |
+
+---
+
+Os resultados completos, as formulações matemáticas,
+as discretizações e as análises numéricas encontram-se
+na dissertação de mestrado associada a este repositório.
 
 ## Como citar
 
