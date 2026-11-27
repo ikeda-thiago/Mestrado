@@ -45,7 +45,39 @@ O trabalho investiga a utilização do Devito na resolução numérica de equaç
 
 ## Organização do repositório
 
-Os códigos desenvolvidos durante a pesquisa estão disponíveis no diretório [Códigos](./Códigos).
+Os códigos estão organizados de acordo com os problemas
+matemáticos investigados na dissertação.
+
+| Problema | Descrição | Códigos |
+|---|---|---|
+| EDP Parabólica | Equação de difusão com diferentes termos fonte | [Acessar](./Códigos/Problemas%20Clássicos/EDP%20Parabólica) |
+| EDP Hiperbólica | Problemas de convecção em uma e duas dimensões | [Acessar](./Códigos/Problemas%20Clássicos/EDP%20Hiperbólica) |
+| EDP Elíptica | Equação de Poisson em duas e três dimensões | [Acessar](./Códigos/Problemas%20Clássicos/EDP%20Elíptica) |
+| Navier-Stokes | Problema da cavidade com tampa móvel utilizando a formulação corrente-vorticidade | [Acessar](./Códigos/Navier-Stokes/Cavidade%20Lid-Driven) |
+| Integração Devito e PETSc | Comparação entre a técnica de pseudo-transiente e a resolução de sistemas lineares com PETSc | [Acessar](./Códigos/PETSc) |
+
+Cada diretório contém os códigos correspondentes e uma
+descrição dos problemas matemáticos investigados.
+
+## Resultados numéricos
+
+### Equações diferenciais parciais hiperbólicas
+
+Resultados das simulações numéricas dos problemas
+de convecção utilizando o Devito.
+
+| Simulação original | Simulação modificada |
+|:---:|:---:|
+| ![Simulação original](./Códigos/Problemas%20Clássicos/EDP%20Hiperbólica/GIFs/wave_propagation_3d.gif) | ![Simulação modificada](./Códigos/Problemas%20Clássicos/EDP%20Hiperbólica/GIFs/modified_wave_propagation_3d.gif) |
+
+### Integração Devito e PETSc
+
+Resultados numéricos da equação de Poisson obtidos
+com as abordagens investigadas na dissertação.
+
+| Devito — Pseudo-transiente | Devito + PETSc |
+|:---:|:---:|
+| ![Devito](./Códigos/PETSc/11_devito.png) | ![PETSc](./Códigos/PETSc/21_petsc.png) |
 
 ## Como citar
 
