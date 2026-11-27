@@ -1,16 +1,64 @@
-(sujeito a mudanças)
+# Explorando Devito: uma Abordagem para Otimizar a Resolução de Escoamentos Viscosos por Diferenças Finitas
 
-# Dissertação de Mestrado - Explorando Devito: uma Abordagem para Otimizar a Resolução de Escoamentos Viscosos por Diferenças Finitas
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Devito](https://img.shields.io/badge/Devito-Scientific_Computing-blue)
+![PETSc](https://img.shields.io/badge/PETSc-Linear_Solvers-orange)
+![Status](https://img.shields.io/badge/Status-Concluído-success)
 
-## Códigos da Dissertação
+## Sobre o repositório
 
-Este repositório contém todos os códigos desenvolvidos para a minha dissertação de Mestrado em Matemática Aplicada e Computacional, sob orientação da Profª. Drª. Gilcilene Sanchez de Paulo.
+Este repositório reúne os códigos computacionais desenvolvidos durante o mestrado em Matemática Aplicada e Computacional da Universidade Estadual Paulista (UNESP), campus de Presidente Prudente.
 
+O trabalho investiga a utilização do Devito na resolução numérica de equações diferenciais parciais por meio do Método de Diferenças Finitas, com ênfase em aplicações de Fluidodinâmica Computacional (CFD).
 
-## Resumo
+## Informações acadêmicas
 
-O estudo e a resolução de problemas modelados por equações diferenciais desempenham um papel fundamental na ciência e engenharia. A técnica de diferenças finitas é uma abordagem comum para resolver equações diferenciais ordinárias e parciais, porém sua implementação manual pode ser trabalhosa e suscetível a erros. Neste contexto surge o Devito, uma ferramenta de código aberto desenvolvida em Python que automatiza a geração e otimização de códigos de diferenças finitas, originalmente criada para aplicações sísmicas mas já testada com sucesso em problemas clássicos de CFD.
+- **Autor:** Thiago Burgo Ikeda
+- **Orientadora:** Profa. Dra. Gilcilene Sanchez de Paulo
+- **Instituição:** FCT/UNESP
+- **Programa:** Pós-Graduação em Matemática Aplicada e Computacional (PosMAC)
+- **Período:** 2024–2026
+- **Financiamento:** CAPES
 
-Este trabalho inicia com a implementação de problemas modelados por EDPs clássicas (parabólicas, hiperbólicas e elípticas) no Devito, servindo como fundamentação para o desenvolvimento posterior. Em seguida, o foco principal é a implementação da formulação corrente-vorticidade (ψ-ω) para as equações de Navier-Stokes, aplicada ao problema da cavidade *lid-driven*. Esta estratégia visa contornar limitações da formulação atual do Devito, que baseia o cálculo da pressão em uma equação de Poisson sem condição de contorno natural fisicamente aceitável.
+## Objetivos
 
-Os resultados numéricos obtidos, embora satisfatórios, apontam algumas limitações da formulação atual no Devito, como o uso exclusivo de métodos explícitos (Jacobi) para solução da equação de Poisson. Este trabalho demonstra que o Devito é uma ferramenta promissora e em construção, cujas limitações podem ser superadas com contribuições de pesquisadores, abrindo caminhos para futuras aplicações em escoamentos de fluidos não-Newtonianos.
+- Investigar a utilização do Devito na resolução numérica de equações diferenciais parciais.
+- Explorar a geração automatizada de códigos de diferenças finitas.
+- Implementar a formulação corrente-vorticidade das equações de Navier-Stokes.
+- Investigar a integração do PETSc ao Devito para a resolução de sistemas lineares.
+- Contribuir para a reprodutibilidade de simulações numéricas.
+
+## Problemas estudados
+
+- Equações diferenciais parciais parabólicas;
+- Equações diferenciais parciais hiperbólicas;
+- Equações diferenciais parciais elípticas;
+- Equação de Poisson;
+- Equações de Navier-Stokes;
+- Problema da cavidade com tampa móvel (lid-driven cavity).
+
+## Ferramentas computacionais
+
+- [Python](https://www.python.org/)
+- [Devito](https://www.devitoproject.org/)
+- [PETSc](https://petsc.org/)
+
+## Organização do repositório
+
+Os códigos desenvolvidos durante a pesquisa estão disponíveis no diretório [Códigos](./Códigos).
+
+## Como citar
+
+Ao utilizar os códigos deste repositório em trabalhos acadêmicos, recomenda-se citar a dissertação:
+
+IKEDA, T. B. Explorando Devito: uma Abordagem para Otimizar a Resolução de Escoamentos Viscosos por Diferenças Finitas. Dissertação (Mestrado em Matemática Aplicada e Computacional) — Universidade Estadual Paulista, Presidente Prudente, 2026.
+
+## Agradecimentos
+
+O presente trabalho contou com o apoio da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES).
+
+## Contato
+
+- [Currículo Lattes](https://lattes.cnpq.br/3601272245939146)
+- [ORCID](https://orcid.org/0000-0002-8219-1749)
+- [GitHub](https://github.com/ikeda-thiago)
