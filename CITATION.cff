@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "Scientific Computing with Devito: Finite Difference Methods for Viscous Flow Simulations"
+type: software
+authors:
+  - family-names: "Ikeda"
+    given-names: "Thiago Burgo"
+    orcid: "https://orcid.org/0000-0002-8219-1749"
+    affiliation: "São Paulo State University (UNESP)"
+repository-code: "https://github.com/ikeda-thiago/Mestrado"
+abstract: >
+  Scientific computing implementations developed during
+  a master's research project in Applied and Computational
+  Mathematics at UNESP. The codes explore finite difference
+  methods using Devito and PETSc for the numerical solution
+  of partial differential equations, with emphasis on
+  computational fluid dynamics and the Navier-Stokes equations.
+keywords:
+  - Devito
+  - PETSc
+  - Python
+  - Finite Difference Method
+  - Computational Fluid Dynamics
+  - Navier-Stokes Equations
+  - Scientific Computing
+  - Numerical Methods
