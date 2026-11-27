@@ -51,7 +51,7 @@ Os códigos desenvolvidos durante a pesquisa estão disponíveis no diretório [
 
 Ao utilizar os códigos deste repositório em trabalhos acadêmicos, recomenda-se citar a dissertação:
 
-IKEDA, T. B. Explorando Devito: uma Abordagem para Otimizar a Resolução de Escoamentos Viscosos por Diferenças Finitas. Dissertação (Mestrado em Matemática Aplicada e Computacional) — Universidade Estadual Paulista, Presidente Prudente, 2026.
+IKEDA, T. B. Explorando Devito: uma Abordagem para Otimizar a Resolução de Escoamentos Viscosos por Diferenças Finitas. Dissertação (Mestrado em Matemática Aplicada e Computacional) - Faculdade de Ciências e Tecnologia, Universidade Estadual Paulista, Presidente Prudente, 2026.
 
 ## Agradecimentos
 
